@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madhu Sudhan Telugu | Software Developer · React, TypeScript &amp; DB2</title>
+<meta name="description" content="Software developer based in India with experience in web applications and DB2 development at Cognizant. Explore React, TypeScript, COBOL and SQL projects.">
+<link rel="stylesheet" href="styles.css"><script type="module" src="Portfolio.js"></script>
+</head>
+<body id="home">
+<header><nav><a href="#home" class="brand" aria-label="Madhu Sudhan Telugu home">Madhu<span>.</span></a>
+<button id="menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
+<div id="links"><a href="#work">Projects</a><a href="#notes">Dev notes</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#books">Books</a><a href="#contact">Contact</a></div>
+<button id="theme" aria-label="Switch to dark mode">☾</button><a class="outline" href="Madhu-Sudhan-Telugu.pdf" download>Résumé ↓</a></nav></header>
+<main>
+<section class="hero"><div class="intro">
+<div class="hello">Hey, I’m</div>
+<h1>Madhu Sudhan<br>Telugu<span>.</span></h1>
+<p>I started out building websites. Now I work with DB2 at <strong>Cognizant</strong>. After hours, I’m usually back in React and TypeScript, building tools for students.</p>
+<p class="available"><i></i> Open to software developer roles</p>
+<div class="actions"><a class="primary" href="#work">See my work ↓</a><a href="https://github.com/mdhusdhn-telugu">GitHub ↗</a><a href="https://www.linkedin.com/in/madhusudhantelugu/">LinkedIn ↗</a></div></div>
+<figure class="portrait"><img src="madhu-portrait.webp" alt="Watercolour portrait of Madhu Sudhan Telugu in glasses and a checked shirt" width="1000" height="1000" fetchpriority="high"></figure></section>
+<section class="wrap" id="work"><div class="heading"><h2>Things I’ve built</h2><a href="https://github.com/mdhusdhn-telugu?tab=repositories">More on GitHub ↗</a></div>
+<article id="codeastra"><div><label>Full-stack web development</label><h3>CodeAstra</h3><p>Where should a student’s code actually run? That was the interesting part of building CodeAstra. JavaScript and Python can run in the browser. For Java and C++, I used Judge0.</p><div class="tags">React · Vite · WebAssembly · Web Workers · Judge0</div><div class="actions"><a href="https://mycodeastra.netlify.app/">Live app ↗</a><a href="https://github.com/mdhusdhn-telugu/CareerOs">Source code ↗</a></div></div>
+<div class="demo"><strong>Pick a language to see the route</strong><div class="choices" id="langs"><button aria-pressed="true">JavaScript</button><button aria-pressed="false">Python</button><button aria-pressed="false">Java / C++</button></div><div class="route"><span>Submission</span> → <b id="engine">Web Worker</b> → <span>Test cases</span></div><p id="flow" aria-live="polite">A worker runs JavaScript outside the main UI thread so the editor can stay responsive.</p></div></article>
+<article id="loans"><div><label>Cognizant training capstone</label><h3>Housing loan processing</h3><p>One applicant, two loans. What happens when only one is paid off? I wrote the COBOL batch job that archives the closed loan and keeps the applicant on file for the other one.</p><div class="tags">COBOL · DB2 · JCL · VSAM · GDG</div><details><summary>Backup and reporting logic</summary><p>I backed up the loan and payment files to generation data groups with a 12-generation limit. The history report uses a cutoff date and prints 12 detail lines per page.</p></details></div>
+<div class="demo"><strong>Try that edge case</strong><small>Fictional records · One applicant</small><table><thead><tr><th>Loan</th><th>Status</th><th>Location</th></tr></thead><tbody><tr><td>L-101</td><td>Closed</td><td id="loc">Loan table</td></tr><tr><td>L-102</td><td>Active</td><td>Loan table</td></tr></tbody></table>
+<button id="run">Run cleanup →</button><p id="result" aria-live="polite">Both loans belong to the same applicant.</p></div></article>
+<article id="particles"><div><label>Interactive frontend</label><h3>The particle sketch</h3><p>Try switching shapes halfway through a transition. I save each point’s current position before it starts moving again, so the animation can change direction without jumping. Drag the sketch to rotate it.</p><div class="tags">TypeScript · Three.js · GLSL · Canvas</div><div class="actions"><a href="https://github.com/mdhusdhn-telugu/MyPortfolio/blob/portfolio-v2/src/main.ts">Source code ↗</a></div></div>
+<div class="visual"><canvas aria-hidden="true"></canvas>
+<div class="switch" aria-label="Choose a technical focus" role="group"><button aria-pressed="true">Web</button><button aria-pressed="false">Systems</button><button aria-pressed="false">Data</button><button id="pause" aria-label="Pause animation">Ⅱ</button></div>
+<small id="stack" aria-live="polite">React · TypeScript · Three.js</small></div></article><article><div><label>Responsive web design</label><h3>A dairy website</h3><p>I designed separate paths for farmers registering for milk pickups and customers browsing products or looking for support.</p><div class="tags">HTML · CSS · JavaScript</div><div class="actions"><a href="https://madhudairydelights.netlify.app/">Live site ↗</a><a href="https://github.com/mdhusdhn-telugu/Dairy-Website">Source code ↗</a></div></div><div class="paths"><p>Farmer <span>→</span> Register <span>→</span> Schedule pickup</p><p>Customer <span>→</span> Browse products <span>→</span> Get help</p></div></article></section>
+<section class="wrap" id="notes">
+<div class="heading"><h2>From my dev notebook</h2><a href="https://github.com/mdhusdhn-telugu">Browse my code ↗</a></div>
+<div class="folio">
+<div class="tabs" role="group" aria-label="Choose a development note"><button aria-pressed="true" aria-controls="budgetNote">Expense Tracker</button><button aria-pressed="false" aria-controls="snakeNote">Snake Game</button><button aria-pressed="false" aria-controls="jobsNote">MaSudhan Jobs</button><button aria-pressed="false" aria-controls="mediaNote">Memory Sharing</button></div>
+<div class="leaf" id="budgetNote">
+<div><h3>What changes when a month becomes a quarter?</h3><p>In my expense tracker, the chart can show spending by month or by quarter. I use date-fns to calculate the boundaries of each period, then group the expenses before drawing the chart with Recharts.</p>
+<a href="https://github.com/mdhusdhn-telugu/Expense-Tracker/blob/main/src/components/HistoricalBudget.tsx">Read HistoricalBudget.tsx ↗</a></div>
+<div class="experiment"><strong>Try the same six months</strong><small>Sample expenses in rupees</small>
+<div id="period"><button aria-pressed="true">Monthly</button><button aria-pressed="false">Quarterly</button></div>
+<div id="bars" aria-live="polite"></div></div></div>
+<div class="leaf" id="snakeNote" hidden>
+<div><h3>Why ignore an arrow key?</h3><p>When the snake is moving right, pressing left would send it straight back into its body. My React keyboard handler checks the current direction before accepting a turn.</p><a href="https://github.com/mdhusdhn-telugu/SnakeGame/blob/main/src/components/Game.jsx">Read Game.jsx ↗</a></div>
+<div class="experiment"><strong>Test the direction check</strong><small>Choose the next direction.</small><div id="arrows"><button aria-label="Left">←</button><button aria-label="Up">↑</button><button aria-label="Down">↓</button><button aria-label="Right">→</button></div><p id="turn" aria-live="polite">Moving right →. Try left.</p></div>
+</div>
+<div class="leaf" id="jobsNote" hidden>
+<div><h3>When does 59 minutes become an hour?</h3><p>My job board reads a timestamp from a JSON feed. In React, I subtract it from the current time and round down to whole minutes. Slide across the hour mark to see the label change.</p><a href="https://github.com/mdhusdhn-telugu/MaSudhan-Jobs/blob/main/frontend/src/App.tsx">Read App.tsx ↗</a></div>
+<div class="experiment"><strong>Job listing preview</strong><small>Sample listing · Frontend developer</small><output id="ageLabel" for="elapsed">59 minutes ago</output><input type="range" id="elapsed" aria-label="Minutes since the job was found" min="0" max="180" value="59"><div id="elapsedText">59 minutes elapsed</div></div></div>
+<div class="leaf" id="mediaNote" hidden>
+<div><h3>What travels between screens?</h3><p>My React Native app passes a list of selected files to the next screen. Each entry includes a name, a media type and a URI. The gallery uses the type to decide how to display it.</p><a href="https://github.com/mdhusdhn-telugu/MemorySharingApp/blob/master/src/screens/UploadScreen.js">Read UploadScreen.js ↗</a></div>
+<div class="experiment"><strong>Build a sample gallery</strong><small>Demo files only · No uploads</small><div id="picker"><button>+ Photo</button><button>+ Video</button><button>+ Audio</button></div><div id="queue" aria-live="polite">Choose up to six items.</div><button id="clearMedia" disabled>Clear gallery</button></div>
+</div></div></section>
+<section class="wrap" id="experience"><h2>Experience &amp; education</h2>
+<div class="row"><small>Jul 2026 – Present</small><div><h3>DB2 Developer · Cognizant</h3><p>I work with a distributed team on production support and database maintenance in healthcare IT, using DB2, COBOL and JCL.</p></div></div>
+<div class="row"><small>Feb – Jun 2026</small><div><h3>Mainframe Development Program · Cognizant</h3><p>Trained in batch processing, embedded SQL, file management and multi-step job scheduling on IBM z/OS.</p></div></div>
+<div class="row"><small>2022 – 2025</small><div><h3>Bachelor of Computer Applications</h3><p>Rayalaseema University · GPA 9.0/10</p></div></div></section>
+<section id="skills" class="wrap"><h2>Technical skills</h2>
+<div class="board">
+<div class="sheet"><h3>Web development</h3><p>React, TypeScript, JavaScript, HTML, CSS, Three.js</p><a href="#particles">See the particle sketch ↑</a></div>
+<div class="sheet"><h3>Data &amp; backend</h3><p>IBM DB2, SQL, PostgreSQL, MySQL, Python</p><a href="#loans">Try the archive example ↑</a></div>
+<div class="sheet"><h3>Mainframe</h3><p>COBOL, JCL, VSAM, GDG, z/OS</p><a href="#loans">Read about the batch job ↑</a></div>
+<div class="sheet"><h3>Developer tools</h3><p>Git, GitHub, Vite, VS Code, Netlify</p><a href="#codeastra">Explore CodeAstra ↑</a></div>
+</div>
+</section>
+<section class="wrap" id="credentials"><h2>Certifications</h2>
+<dl class="certlist">
+<div><dt>Meta</dt><dd>Front-End Developer Professional Certificate</dd></div>
+<div><dt>Anthropic</dt><dd>Claude Certified Architect — Foundations</dd></div>
+<div><dt>Udemy</dt><dd>The Ultimate MySQL Bootcamp</dd></div>
+</dl></section>
+<section id="books" class="wrap"><div class="writing"><h2>My Bookshelf</h2>
+<p>I started with questions about how things were built. How do you keep a stepwell useful through a dry summer? How do you raise a temple from stone? I also write practical workbooks and stories for children.</p>
+<div id="genres" role="group" aria-label="Browse books by subject"><button aria-pressed="true" aria-controls="shelf0">History</button><button aria-pressed="false" aria-controls="shelf1">Traditions</button><button aria-pressed="false" aria-controls="shelf2">Skills &amp; life</button><button aria-pressed="false" aria-controls="shelf3">Young readers</button></div><small id="countBooks" aria-live="polite">History · 5 of 17 titles</small>
+<a class="amazon" href="https://www.amazon.in/s?i=stripbooks&amp;k=Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Explore on Amazon ↗</a>
+<small>Search Amazon India for available editions. This shelf also includes manuscripts.</small><p class="aside">I also make patterns for Madhu Digital Studio.</p></div><div class="volumes" id="shelf0"><details><summary>How India Built Its Temples</summary><p>How did builders turn individual blocks of stone into a temple? I follow the work from quarry to carving.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=How+India+Built+Its+Temples+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>How India Mastered Water</summary><p>Stepwells, tanks and reservoirs show how communities made water last through dry seasons.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=How+India+Mastered+Water+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>How India Built Its Forts</summary><p>A look at how builders used cliffs, coastlines and hills to shape the defences of Indian forts.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=How+India+Built+Its+Forts+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>How India Mastered Metal</summary><p>From the Delhi Iron Pillar to Chola bronzes, I trace the craft behind India’s metalwork.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=How+India+Mastered+Metal+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>How India Measured the Stars</summary><p>How Indian astronomers used observations of the sky to measure time and build calendars.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=How+India+Measured+the+Stars+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+</div><div class="volumes" id="shelf1" hidden><details><summary>Brahmacharya: Beyond Lust</summary><p>An exploration of self-discipline in Indian philosophy and everyday life.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Brahmacharya%3A+Beyond+Lust+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>The Sacred Symbols of Shiva</summary><p>A guide to the stories and meanings behind Shiva’s symbols.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=The+Sacred+Symbols+of+Shiva+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>Hindu Festivals and the Stories Behind Them</summary><p>A journey through the year in festival stories and regional traditions.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Hindu+Festivals+and+the+Stories+Behind+Them+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>Dashavatara</summary><p>Ten stories about Vishnu’s avatars and the questions each one raises.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Dashavatara+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>Boons and Curses of Hindu Mythology</summary><p>How a promise or a blessing can change the direction of an entire story.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Boons+and+Curses+of+Hindu+Mythology+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+</div><div class="volumes" id="shelf2" hidden><details><summary>Excel Practice Challenges for Job Seekers</summary><p>A workbook of spreadsheet exercises and mock tests for job seekers.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Excel+Practice+Challenges+for+Job+Seekers+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>The Dark Side of Human Behavior</summary><p>Recognising manipulation, understanding behaviour and setting boundaries.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=The+Dark+Side+of+Human+Behavior+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>NOT ALL MEN — He Was Human Too</summary><p>A closer look at the pressures men often keep to themselves.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=NOT+ALL+MEN+%E2%80%94+He+Was+Human+Too+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>Becoming the Woman I Dream Of</summary><p>A guided journal for reflection, gratitude and confidence.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Becoming+the+Woman+I+Dream+Of+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+</div><div class="volumes" id="shelf3" hidden><details><summary>Little Dreams, Big Hearts</summary><p>Bedtime stories about small acts of kindness, friendship and courage.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Little+Dreams%2C+Big+Hearts+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>Little Tales, Big Lessons</summary><p>Short illustrated stories about choices children face in everyday life.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=Little+Tales%2C+Big+Lessons+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+<details><summary>The Seven Gates of Thunderwood</summary><p>Aarush follows clues through a forest adventure filled with puzzles and hidden doors.<a href="https://www.amazon.in/s?i=stripbooks&amp;k=The+Seven+Gates+of+Thunderwood+Madhu+Sudhan+Telugu" target="_blank" rel="noopener">Search Amazon for this title ↗</a></p></details>
+</div></section>
+<section class="wrap" id="next"><figure><img loading="lazy" src="desk.webp" alt="Watercolour of a laptop, a notebook and coffee below a hilltop fort"><figcaption>Coding, coffee, repeat.</figcaption></figure><div><h2>What I’m looking for</h2><p>I’m open to software development roles where I can build web applications with React and TypeScript or work on database systems with SQL and DB2.</p><p>I’m especially interested in work that connects the two, like taking a report from the database query all the way to the screen.</p><a href="Madhu-Sudhan-Telugu.pdf" download>Download my résumé ↓</a></div></section>
+</main>
+<footer id="contact" class="wrap"><label>Nandyal, India</label><h2>Have a role in mind?</h2><a href="mailto:mdhusdhn.telugu@gmail.com">mdhusdhn.telugu@gmail.com ↗</a><div class="actions"><a href="#credentials">Certifications ↑</a><a href="https://www.linkedin.com/in/madhusudhantelugu/">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div></footer></body></html>

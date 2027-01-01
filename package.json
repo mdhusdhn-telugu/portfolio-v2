@@ -1,0 +1,19 @@
+{
+  "name": "madhu-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node fonts.mjs && tsc --noEmit && esbuild src/main.ts --bundle --minify --format=esm --outfile=dist/Portfolio.js"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "@fontsource/caveat": "^5.2.0",
+    "@fontsource/dm-sans": "^5.2.0",
+    "@fontsource/fraunces": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3",
+    "esbuild": "0.25.10"
+  }
+}
