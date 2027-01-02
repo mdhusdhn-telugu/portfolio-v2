@@ -20,7 +20,7 @@ function App(){
   w.postMessage({query:q})
  }
  useEffect(()=>{run(presets[0].query);return()=>{worker.current?.terminate();window.clearTimeout(timer.current)}},[])
- function toggleTheme(){const val=!dark;setDark(val);document.documentElement.classList.toggle('dark',val);try{localStorage.setItem('paper-theme',String(val))}catch{}}
+ function toggleTheme(){const val=!dark;setDark(val);document.documentElement.classList.toggle('dark',val);try{localStorage.setItem('paper-theme',val?'dark':'light')}catch{}}
  return <><header className="lab-nav"><a className="brand" href="./">Madhu<span>.</span></a><a href="./#work">Back to projects</a><button aria-label={dark?'Switch to light mode':'Switch to dark mode'} onClick={toggleTheme}>{dark?'☀':'☾'}</button></header>
  <main className="lab-main"><p className="eyebrow">Developer notebook / Database lab</p><h1>SQL visualizer<span>.</span></h1><p className="lab-intro">Run real SQLite queries in your browser, inspect joins and see the query plan. All records are fictional; the database is recreated for every run.</p>
  <div className="preset-row" role="group" aria-label="SQL query examples">{presets.map((p,i)=><button key={p.name} aria-pressed={active===i} onClick={()=>{setActive(i);setQuery(p.query);run(p.query)}}>{p.name}</button>)}</div>

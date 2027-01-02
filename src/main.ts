@@ -49,7 +49,7 @@ function appearance(dark:boolean){
  particles?.theme(dark)
 }
 theme.onclick=()=>{appearance(!root.classList.contains('dark'));try{localStorage.setItem('paper-theme',root.classList.contains('dark')?'dark':'light')}catch{}}
-try{appearance(localStorage.getItem('paper-theme')==='dark')}catch{appearance(false)}
+try{appearance(['dark','true'].includes(localStorage.getItem('paper-theme')||''))}catch{appearance(false)}
 function setPause(value:boolean){
  paused=value;controls();particles?.pause(value)
  if(value)document.getAnimations().forEach(a=>a.cancel())
