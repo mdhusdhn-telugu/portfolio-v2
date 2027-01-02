@@ -3,17 +3,25 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node fonts.mjs && tsc --noEmit && esbuild src/main.ts --bundle --minify --format=esm --outfile=dist/Portfolio.js"
+    "build": "node fonts.mjs && tsc --noEmit && node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:worker": "node --experimental-vm-modules tests/worker-runtime.mjs"
   },
   "dependencies": {
-    "three": "0.180.0",
     "@fontsource/caveat": "^5.2.0",
     "@fontsource/dm-sans": "^5.2.0",
-    "@fontsource/fraunces": "^5.2.0"
+    "@fontsource/fraunces": "^5.2.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "sql.js": "1.13.0",
+    "three": "0.180.0"
   },
   "devDependencies": {
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "@types/sql.js": "1.4.9",
     "@types/three": "0.180.0",
-    "typescript": "5.9.3",
-    "esbuild": "0.25.10"
+    "esbuild": "0.25.10",
+    "typescript": "5.9.3"
   }
 }
